@@ -1,8 +1,7 @@
 {
     "name": "ST-Mixed-Doubles-Pipeline",
     "display_name": "AI 混合双打协作流水线",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "author": "DevOps Expert",
-    "description": "自动化调用多阶段协作写作流水线（起草 -> 修改 -> 润色）。像 CI/CD 一样自动化你的 AI 写作！",
-    "requires": ["1.11.0"]
+    "description": "自动化调用多阶段协作写作流水线（起草 -> 修改 -> 润色）。像 CI/CD 一样自动化你的 AI 写作！"
 }
